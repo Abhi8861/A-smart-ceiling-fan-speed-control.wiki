@@ -5,7 +5,7 @@
 
 -Gathering required components  
 
--Working on phone to hardware communication in a Block diagram approach  
+-Working on -phone to hardware communication -in a Block diagram approach  
 
 
 
