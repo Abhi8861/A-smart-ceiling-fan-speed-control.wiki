@@ -16,7 +16,7 @@ Welcome to the A-smart-ceiling-fan-speed-control wiki!
 
 -PCB fabrication and wiring for domestic /non commercial use  
 
---Finish by December 16.
+--Finish by March 16.
 
 
 
